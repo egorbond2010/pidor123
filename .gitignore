@@ -1,0 +1,35 @@
+.gradle/
+build/
+out/
+
+# Python environments and caches
+**/.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDE/OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Logs and temp
+logs/
+*.log
+tmp/
+
+# Gradle local caches
+**/loom-cache/
+
+# Python tooling artifacts
+.pytest_cache/
+.mypy_cache/
+
+# Large training/export outputs
+fasttext/tiny_onnx_out/
+fasttext/__pycache__/
+fasttext/chatmod_tiny.onnx.data
+src/main/resources/chatmod_defaults/chatmod_tiny.onnx.data

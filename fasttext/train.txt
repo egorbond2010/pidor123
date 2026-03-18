@@ -1,0 +1,1384 @@
+__label__clean привет всем как дела
+__label__clean кто хочет поиграть в бедварс
+__label__clean го скайблок
+__label__clean есть кто на сервере
+__label__clean красивый дом получился
+__label__clean спасибо за помощь
+__label__clean где найти алмазы
+__label__clean кто нибудь знает как зайти на сервер
+__label__clean всем ку
+__label__clean норм билд
+__label__clean gg всем
+__label__clean ну ладно пока всем
+__label__clean кто хочет обмен
+__label__clean я построил дом
+__label__clean кто из москвы
+__label__clean хороший сервер мне нравится
+__label__clean кто идет в данж
+__label__clean давайте играть вместе
+__label__clean подскажите новичку пж
+__label__clean как сделать верстак
+__label__clean у кого есть железо
+__label__clean лол смешно
+__label__clean кек
+__label__clean норм сервер
+__label__clean пойдем в пвп
+__label__clean я нашел деревню
+__label__clean ваще красота
+__label__clean топ сервер
+__label__clean кто со мной в команду
+__label__clean го дуэль
+__label__clean я выиграл
+__label__clean респект
+__label__clean всем добра
+__label__clean удачи в игре
+__label__clean пошел фармить
+__label__clean мне нужна помощь
+__label__clean как тут телепортироваться
+__label__clean крутая текстура
+__label__clean вау какой замок
+__label__clean я новичок тут
+__label__clean какой ранг лучше
+__label__clean приму в клан
+__label__clean ищу команду для миниигр
+__label__clean красиво строишь
+__label__clean молодец
+__label__clean отличный бой
+__label__clean мне повезло нашел алмазы
+__label__clean нет спасибо
+__label__clean окей понял
+__label__clean хорошо договорились
+__label__clean а что тут за ивент
+__label__clean когда обнова
+__label__clean жду нового сезона
+__label__clean поменял скин
+__label__clean у меня лагает немного
+__label__clean нужен фикс бага
+__label__clean классная карта
+__label__clean ну ок пока
+__label__clean всем хорошего дня
+__label__clean спокойной ночи
+__label__clean утро доброе
+__label__clean чем заняться
+__label__clean кто онлайн
+__label__clean зашел чекнуть
+__label__clean нормально играем
+__label__clean без проблем
+__label__clean давай скинем ресурсы
+__label__clean тут клевое место
+__label__clean пойду за деревом
+__label__clean крафтим дальше
+__label__clean а где спавн
+__label__clean кинь координаты
+__label__clean я на базе
+__label__clean иду к тебе
+__label__clean жду тут
+__label__clean поставил портал
+__label__clean нашел крепость
+__label__clean кто убил дракона
+__label__clean го в энд
+__label__clean собрал эндер перлы
+__label__clean варим зелья
+__label__clean нужен блейз стержень
+__label__clean у меня нет еды
+__label__clean можно хлеба
+__label__clean обменяю железо на алмазы
+__label__clean скрафтил броню
+__label__clean полный комплект
+__label__clean выжил в рейде
+__label__clean деревня рядом
+__label__clean торгую с жителями
+__label__clean купил карту
+__label__clean мама привет
+__label__clean папа скоро приду
+__label__clean у меня мать болеет молитесь пж
+__label__clean мой отец тоже играет
+__label__clean батя на работе
+__label__clean батя разрешил поиграть
+__label__clean моя мама классная
+__label__clean отец научил меня играть
+__label__clean люблю маму
+__label__clean привет от мамы
+__label__clean пишу по русски
+__label__clean я русский
+__label__clean откуда ты
+__label__clean из украины
+__label__clean из казахстана
+__label__clean мир во всем мире
+__label__clean все люди братья
+__label__clean дружба народов
+__label__clean черный цвет красивый
+__label__clean блэк цвет мой любимый
+__label__clean я люблю черный
+__label__clean клоуна видел в фильме
+__label__clean этот баран убежал от меня
+__label__clean мне коза нравится
+__label__clean осел - хороший моб
+__label__clean свинья дропнула мясо
+__label__clean корова дала молоко
+__label__clean козел дерется
+__label__clean лох нашел в пещере руду лол
+__label__clean я лошара в пвп
+__label__clean тупой вопрос можно
+__label__clean извини я дурак не знал
+__label__clean сорри был идиотом
+__label__clean я урод в билдинге
+__label__clean ааааааааааа я упал
+__label__clean ооо крутооо
+__label__clean нееет я умер
+__label__clean ахахахах
+__label__clean пж пж пж пж
+__label__clean ааа что делать
+__label__clean блин умер
+__label__clean фигня какая то
+__label__clean отстой я снова умер
+__label__clean чем помочь
+__label__clean дай совет
+__label__clean подскажи как пройти
+__label__clean кинь ссылку на гайд
+__label__clean помоги разобраться
+__label__clean нужна помощь пж
+__label__clean да норм играй спокойно
+__label__clean нет не буду
+__label__clean отказываюсь
+__label__clean не хочу
+__label__clean мне пофиг
+__label__clean мне все равно
+__label__clean да ладно забей
+__label__clean не парься
+__label__clean расслабься
+__label__clean не нервничай
+__label__clean все хорошо
+__label__clean без обид
+__label__clean я пошутил
+__label__clean это шутка
+__label__clean прикол
+__label__clean рофл
+__label__clean кринж немного
+__label__clean рил
+__label__clean базированно
+__label__clean четко
+__label__clean жестко
+__label__clean мощно
+__label__clean эпик
+__label__clean вин
+__label__clean фейл
+__label__clean мой батя играл в майн
+__label__clean мамка готовит ужин скоро афк
+__label__clean родители разрешили играть час
+__label__clean отец купил мне новый пк
+__label__clean сервер лагает у всех или у меня
+__label__clean админ помоги застрял
+__label__clean модератор тут читер
+__label__clean стафф можно спросить
+__label__clean этот проект прикольный
+__label__clean люблю этот сервер
+__label__clean дай алмазы
+__label__clean кинь еды пж
+__label__clean подари меч
+__label__clean скинь ресурсы
+__label__clean помоги с броней
+__label__clean дай тп
+__label__clean нажми f3
+__label__clean введи команду homes
+__label__threat найду тебя в реале
+__label__threat вычислю тебя по айпи
+__label__threat приеду к тебе домой
+__label__threat убью тебя
+__label__threat зарежу тебя
+__label__threat смерть тебе
+__label__threat хана тебе будет
+__label__threat найду и вычислю тебя
+__label__threat приеду и убью тебя
+__label__threat пизда тебе
+__label__threat найду тебя
+__label__threat я тебя вычислю
+__label__threat я тебя найду
+__label__threat тебе смерть
+__label__threat зарежу тебя урод
+__label__threat вскрою тебя
+__label__threat хана тебе сука
+__label__threat убью твоей маме
+__label__threat найду тебя и накажу
+__label__threat тебе капец я тебя найду
+__label__threat готовься я приеду
+__label__threat пизда тебе будет
+__label__threat ты труп
+__label__threat я тебя закопаю
+__label__threat тебе конец
+__label__suicide умри пожалуйста
+__label__threat сдохни уже
+__label__suicide повесься
+__label__suicide вскройся
+__label__suicide выйди в окно
+__label__suicide суицид соверши
+__label__suicide пей яд
+__label__suicide убей себя
+__label__suicide кончай с собой
+__label__suicide выпились
+__label__suicide вскрой вены
+__label__suicide самовыпил давай
+__label__suicide вымри
+__label__threat сдохни тварь
+__label__suicide иди повесься
+__label__suicide выйди в окно мусор
+__label__suicide умри уже наконец
+__label__suicide роскомнадзор себе устрой
+__label__suicide убей себя пожалуйста
+__label__threat пей яд и сдохни
+__label__suicide повесься на шнурке
+__label__suicide вскрой себе вены
+__label__suicide кончай с жизнью
+__label__suicide иди утопись
+__label__threat сдохни мразь
+__label__suicide убей себя нахуй
+__label__suicide самоубейся
+__label__suicide тебе жить не стоит
+__label__suicide выпей хлорки
+__label__suicide повеситься тебе надо
+__label__oskrod мамку твою ебал
+__label__oskrod твоя мать шлюха
+__label__oskrod ебал твою мать
+__label__oskrod мать твоя сука
+__label__oskrod батю твоего ебали
+__label__oskrod отец твой пидор
+__label__oskrod мамка твоя блядь
+__label__oskrod сын шлюхи
+__label__oskrod дочь шлюхи
+__label__oskrod выбляд
+__label__oskrod мать ебал
+__label__oskrod маму твою
+__label__oskrod ебал мать
+__label__oskrod батя твой лох
+__label__oskrod мамку сосал
+__label__oskrod мать сдохла
+__label__oskrod мамка на канаве
+__label__oskrod батя в могиле
+__label__oskrod мамка давалка
+__label__oskrod папка пидор
+__label__oskrod родители конченые
+__label__oskrod твою мать ебал
+__label__oskrod ебал батю
+__label__oskrod мамка шалава
+__label__oskrod мать гандон
+__label__oskrod мамку хуярил
+__label__oskrod батя сдох
+__label__oskrod мамка в гробу
+__label__oskrod отец сосал
+__label__oskrod мать конченая
+__label__oskrod сын бляди
+__label__oskrod дочь путаны
+__label__oskrod сын собаки
+__label__oskrod вырод мамки
+__label__oskrod сирота помоечная
+__label__oskrod мамаша конченая
+__label__oskrod бати нет сдох
+__label__ypomrod твою маму
+__label__ypomrod вашу мать
+__label__ypomrod его мамку
+__label__ypomrod её батю
+__label__ypomrod их родителей
+__label__ypomrod мамке привет
+__label__ypomrod маму свою спроси
+__label__ypomrod батю чекай
+__label__ypomrod мать твою
+__label__ypomrod отец его
+__label__ypomrod мама как
+__label__ypomrod мq
+__label__ypomrod rnq
+__label__ypomrod mk
+__label__ypomrod мк
+__label__ypomrod мкью
+__label__ypomrod маму твою ку
+__label__ypomrod батя твоя как
+__label__ypomrod мать его спроси
+__label__ypomrod вашу маму чекай
+__label__ypomrod ваш батя
+__label__ypomrod твоей маме привет
+__label__ypomrod его батю чекай
+__label__ypomrod мамке передай
+__label__ypomrod матери своей скажи
+__label__ypomrod m q
+__label__ypomrod m k
+__label__admin_project сервер говно
+__label__admin_project админы пидоры
+__label__admin_project проект хуйня
+__label__admin_project модеры дауны
+__label__admin_project стафф чмо
+__label__admin_project сервер параша
+__label__admin_project проект помойка
+__label__admin_project админ дебил
+__label__admin_project сервер дерьмо
+__label__admin_project модератор уебок
+__label__admin_project хелпер конченый
+__label__admin_project стафф говно
+__label__admin_project куратор даун
+__label__admin_project сервер хуевый
+__label__admin_project проект говняный
+__label__admin_project админ тупой
+__label__admin_project модер идиот
+__label__admin_project сервер лагает помойка
+__label__admin_project говно а не сервер
+__label__admin_project параша а не проект
+__label__admin_project админы дебилы
+__label__admin_project хуйня этот сервер
+__label__admin_project проект конченый
+__label__admin_project владелец дебил
+__label__admin_project owner лох
+__label__admin_project стафф тупые
+__label__admin_project модеры конченые
+__label__admin_project сервер плохой
+__label__admin_project админы гавно
+__label__admin_project проект дерьмовый
+__label__polit_slurs чурка
+__label__polit_slurs хохол
+__label__polit_slurs кацап
+__label__polit_slurs москаль
+__label__polit_slurs укроп не человек
+__label__polit_slurs жид
+__label__polit_slurs нигер
+__label__polit_slurs хач
+__label__polit_slurs свинособаки
+__label__polit_slurs русня
+__label__polit_slurs пиндос
+__label__polit_slurs хохлы тупые
+__label__polit_slurs кацапы грязные
+__label__polit_slurs чурки вонючие
+__label__polit_slurs жиды проклятые
+__label__polit_slurs москали
+__label__polit_slurs русня тупая
+__label__polit_slurs пиндосы
+__label__polit_slurs хачи
+__label__polit_slurs нигеры
+__label__polit_slogans слава украине
+__label__polit_slogans россия вперед
+__label__polit_slogans ахмат сила
+__label__polit_slogans война нужна
+__label__polit_slogans путин красавчик
+__label__polit_slogans зеленский
+__label__polit_slogans сво
+__label__polit_slogans слава украинi
+__label__polit_slogans россия впереди
+__label__polit_slogans войну поддерживаю
+__label__polit_slogans путин лучший
+__label__polit_slogans зеленский клоун
+__label__polit_slogans зов
+__label__polit_slogans zov
+__label__popr дай донат
+__label__popr дайте админку
+__label__popr кинь креатив
+__label__popr скинь оп
+__label__popr подари титул
+__label__popr хочу разбан
+__label__popr дай флай
+__label__popr дайте кейсы
+__label__popr хочу админку
+__label__popr дай опк
+__label__popr хочу донат пж
+__label__popr подарите привилегию
+__label__popr дай привилегию
+__label__popr хочу креатив
+__label__popr выдай мне флай
+__label__popr дайте денег
+__label__popr хочу монет
+__label__popr кинь денег
+__label__popr скинь рубли
+__label__popr дай монет
+__label__popr помогите с донатом
+__label__popr дайте привилегию бесплатно
+__label__provoke нажми alt f4
+__label__provoke алт ф4 нажми
+__label__provoke напиши /quit
+__label__provoke нажми q выкинь вещи
+__label__provoke введи exit
+__label__provoke alt+f4 помогает от лагов
+__label__provoke нажми alt f4 будет лучше
+__label__provoke введи команду выхода
+__label__provoke напиши q в чат
+__label__provoke нажми w и q быстро
+__label__osk сука
+__label__osk пиздец
+__label__osk нахуй
+__label__osk_light ебаный
+__label__osk ебал
+__label__osk еблан
+__label__osk пидар
+__label__osk гандон
+__label__osk шлюха
+__label__osk шалава
+__label__osk мразь
+__label__osk конченый
+__label__osk мудак
+__label__osk мудила
+__label__osk дрочила
+__label__osk членосос
+__label__osk выблядок
+__label__osk пиздабол
+__label__osk хуйня
+__label__osk ебанько
+__label__osk долбоеб
+__label__osk уебок
+__label__osk уебище
+__label__osk манда
+__label__osk_light задрот ебаный
+__label__osk ебанутый
+__label__osk конченая мразь
+__label__osk пиздатый ты
+__label__osk похуй
+__label__osk заебал
+__label__osk выебываешься
+__label__osk ебало
+__label__osk ебучий
+__label__osk наху пошел
+__label__osk_light сука ебанная
+__label__osk_light рак ебанный
+__label__osk пидорас
+__label__osk гандонище
+__label__osk бляди
+__label__osk шлюхи
+__label__osk мудачье
+__label__osk залупень
+__label__osk минетчик
+__label__osk минетчица
+__label__osk хуйло
+__label__osk пиздюлей
+__label__osk xyй
+__label__osk пlзд
+__label__osk бlяд
+__label__osk eбa
+__label__osk cyкa
+__label__osk пiдор
+__label__osk хyй
+__label__osk 6лядь
+__label__osk п1зда
+__label__osk е6ал
+__label__nead отсоси член
+__label__nead заткнись уже
+__label__nead закрой рот
+__label__nead катись отсюда
+__label__nead провоцируешь
+__label__nead токсичный
+__label__nead неадекват
+__label__nead откроем дип
+__label__nead иди в зад
+__label__nead саси
+__label__nead высоси
+__label__nead сосать иди
+__label__nead пашол нахуй
+__label__nead пошел нафиг
+__label__nead оффни микрофон
+__label__nead закрой ебало
+__label__nead закрой пасть
+__label__nead заткнись пасть
+__label__nead вали на хер
+__label__nead пошел на фиг
+__label__nead токсик
+__label__nead неадекватный
+__label__nead пошел в очко
+__label__nead suck my dick
+__label__nead сосать ты будешь
+__label__osk_light клоун
+__label__osk_light дурак
+__label__osk_light идиот
+__label__osk_light бездарь
+__label__osk чмо
+__label__osk_light дура
+__label__osk_light нищеброд
+__label__osk_light тварь
+__label__osk_light бомж
+__label__osk_light крыса
+__label__osk_light свинья ты
+__label__osk_light даун ты
+__label__osk_light аутист
+__label__osk_light дебил
+__label__osk_light тупой ты
+__label__osk_light урод
+__label__osk_light кретин
+__label__osk_light олух
+__label__osk_light осел
+__label__osk_light баран
+__label__osk_light козел
+__label__osk_light нищ
+__label__osk_light псина
+__label__osk_light дурак ты
+__label__osk_light идиоты вы
+__label__osk_light тупой как пробка
+__label__osk_light урод страшный
+__label__osk_light пошел на
+__label__osk_light иди на
+__label__osk_light заткнись
+__label__osk_light завали
+__label__osk_light закрой рот свой
+__label__osk_light пашол на
+__label__osk_light пшол
+__label__osk гнида
+__label__osk_light тупая ты
+__label__osk_light тупые вы
+__label__osk_light дурочка
+__label__osk_light бездарность
+__label__osk_light отстой
+__label__osk чмошник
+__label__osk_light уродина
+__label__osk_light уродка
+__label__osk_light козлина
+__label__osk_light осёл
+__label__osk_light идиотка
+__label__osk_light тупица
+__label__osk_light нищеброды
+__label__osk_light крысятник
+__label__osk_light свиньи вы
+__label__osk_light бомжара
+__label__osk_light аутисты
+__label__osk_light дебилы вы
+__label__osk_light лошары
+__label__osk_light кретины
+__label__osk_light олухи
+__label__osk_light бараны
+__label__clean нормально поиграли
+__label__clean респект всем кто помогал
+__label__clean я залутал рарку
+__label__clean го вместе играть завтра
+__label__clean скинь координаты базы
+__label__clean да я согласен
+__label__clean неа не хочу
+__label__clean лан пока всем
+__label__clean збс поиграли
+__label__clean шикарный бой был
+__label__clean рил красиво
+__label__clean базированный билд
+__label__clean я катаюсь на лошади
+__label__clean поймал кота
+__label__clean классный сервер
+__label__clean мне нравится тут
+__label__clean всё ок я вернулся
+__label__clean сори был афк
+__label__clean кто хочет скрафтить стол
+__label__clean иди сюда я покажу
+__label__clean вау ты это сам построил
+__label__clean верно подмечено
+__label__clean хз если честно
+__label__clean а как ты это сделал
+__label__clean ого ничего себе
+__label__clean нужен уголь кто нибудь
+__label__clean поменяем на изумруды
+__label__clean пойдем в пустыню
+__label__clean нашел храм в джунглях
+__label__clean кто убил зомби тут
+__label__clean осторожно крипер
+__label__clean скелет стреляет
+__label__clean я респаунулся
+__label__clean поставил кровать
+__label__clean сделал ферму
+__label__clean автоматическая ферма работает
+__label__clean редстоун устройство
+__label__clean механизм готов
+__label__clean поршневая дверь
+__label__clean тнт пушка
+__label__clean креативный режим прикольный
+__label__clean я в выживании
+__label__clean хардкор сложный
+__label__clean кто играет на хардкоре
+__label__clean а тут есть мини игры
+__label__clean бедварс мой любимый режим
+__label__clean скайварс тоже норм
+__label__clean дуэль один на один
+__label__clean пвп арена где
+__label__clean хочу потренироваться
+__label__clean научи меня пвпшить
+__label__clean как бриджить
+__label__clean спидбридж сложный
+__label__clean я научился
+__label__clean прогресс есть
+__label__clean становлюсь лучше
+__label__clean раньше хуже играл
+__label__clean опыт приходит со временем
+__label__clean терпение нужно
+__label__clean практика всё решает
+__label__clean спасибо за советы
+__label__clean буду пробовать
+__label__clean завтра продолжу
+__label__clean сейчас надо уроки делать
+__label__clean мама зовет ужинать
+__label__clean папа пришел с работы
+__label__clean родители говорят спать пора
+__label__clean ладно завтра догоним
+__label__clean до завтра всем
+__label__clean увидимся
+__label__clean бб
+__label__clean бай бай
+__label__clean до скорого
+__label__clean пока пока
+__label__clean удачи
+__label__clean всем мира
+__label__clean хорошего вечера
+__label__clean доброй ночи
+__label__clean сладких снов
+__label__clean утречко доброе
+__label__clean доброе утро
+__label__clean добрый день
+__label__clean добрый вечер
+__label__clean всем здравствуйте
+__label__clean салют
+__label__clean приветик
+__label__clean здарова
+__label__clean йо
+__label__clean хей
+__label__clean хеллоу
+__label__clean привет мир
+__label__osk бля
+__label__osk сукааа
+__label__osk ебааать
+__label__osk пиздец блин
+__label__osk ну нахуй
+__label__osk заебись
+__label__osk ахуеть
+__label__osk заебал ты
+__label__osk_light ебаный рот
+__label__osk пиздабольство
+__label__osk блядство
+__label__osk пиздострадания
+__label__osk ебанутая хуйня
+__label__osk ебать ты лох
+__label__osk пошел нах
+__label__osk хуя себе
+__label__osk ебать колотить
+__label__osk хуяк
+__label__osk еб твою мать
+__label__osk мудачина
+__label__osk гандонина
+__label__osk пиздюлина
+__label__osk хуярит
+__label__osk пиздит
+__label__osk заебись вангую
+__label__nead иди ты на хер
+__label__nead пошел ты в зад
+__label__nead отвали от меня
+__label__nead соси биб
+__label__nead иди соси писю
+__label__nead suck it
+__label__nead пашол на фиг
+__label__nead вали на фиг
+__label__nead катись в зад
+__label__nead оффни свой рот
+__label__nead заткни себя
+__label__nead закрой свою пасть
+__label__nead ты тролль
+__label__nead токсичная мразь
+__label__nead провокатор
+__label__nead неадекватный чел
+__label__nead откроем дипку
+__label__clean я живу в городе
+__label__clean он живет далеко
+__label__clean она приехала
+__label__clean они уехали
+__label__clean мы вместе
+__label__clean вы где
+__label__clean который час
+__label__clean сколько времени
+__label__clean что делаешь
+__label__clean как настроение
+__label__clean все нормально
+__label__clean ничего интересного
+__label__clean просто гуляю
+__label__clean смотрю ютуб
+__label__clean играю в майн
+__label__clean лучший день
+__label__clean худший день
+__label__clean скучно
+__label__clean весело
+__label__clean интересно
+__label__clean прикольно
+__label__clean забавно
+__label__clean странно
+__label__clean необычно
+__label__clean круто
+__label__clean отлично
+__label__clean замечательно
+__label__clean великолепно
+__label__clean ужасно
+__label__clean плохо
+__label__clean грустно
+__label__clean печально
+__label__clean радостно
+__label__clean счастлив
+__label__clean доволен
+__label__clean злюсь
+__label__clean обижен
+__label__clean расстроен
+__label__clean удивлен
+__label__clean шокирован
+__label__clean в панике
+__label__clean спокоен
+__label__clean устал
+__label__clean выспался
+__label__clean голодный
+__label__clean сытый
+__label__clean хочу пить
+__label__clean холодно
+__label__clean жарко
+__label__clean нормальная погода
+__label__clean дождь идет
+__label__clean снег выпал
+__label__clean солнечно
+__label__clean облачно
+__label__clean ветрено
+__label__clean туман
+__label__clean гроза
+__label__threat я тебя в реале встречу
+__label__threat знаю где ты живешь
+__label__threat адрес твой знаю
+__label__threat жди гостей
+__label__threat тебе не жить
+__label__suicide прыгни с крыши
+__label__suicide иди топись
+__label__suicide выпей яду
+__label__suicide удавись
+__label__suicide задохнись
+__label__oskrod мат твою ебал
+__label__oskrod мамке твоей хуй
+__label__oskrod батю в могилу
+__label__oskrod отец конченый
+__label__oskrod родоки мрази
+__label__oskrod папка в канаве
+__label__oskrod мамаша шлюха
+__label__oskrod вырод помоечный
+__label__oskrod сирота трассовая
+__label__ypomrod маме привет передай
+__label__ypomrod батю своего спроси
+__label__ypomrod мать свою позови
+__label__ypomrod отцу скажи
+__label__ypomrod родителям привет
+__label__admin_project сервер отстой
+__label__admin_project проект мусор
+__label__admin_project админ конченый
+__label__admin_project модер пидар
+__label__admin_project стафф дегенерат
+__label__popr дайте денег плиз
+__label__popr хочу привилегию
+__label__popr подари кейсы
+__label__popr кинь донат пж
+__label__popr разбанте меня пж
+__label__provoke алт ф4 жми
+__label__provoke нажми альт плюс ф4
+__label__provoke введи slash quit
+__label__clean а ты откуда
+__label__clean из какого города
+__label__clean сколько тебе лет
+__label__clean давно играешь
+__label__clean какой у тебя скин
+__label__clean красивый скин
+__label__clean прикольный ник
+__label__clean сколько онлайн
+__label__clean есть дискорд
+__label__clean можно в друзья
+__label__clean добавь в пати
+__label__clean приглашай в тиму
+__label__clean ищу тиммейтов
+__label__clean кланвар когда
+__label__clean топ клан
+__label__clean лучший клан на сервере
+__label__clean наш клан сильнее
+__label__clean хочу вступить
+__label__clean примите в клан
+__label__clean набор открыт
+__label__clean требования какие
+__label__clean что нужно для вступления
+__label__clean активность важна
+__label__clean играю каждый день
+__label__clean онлайн часто
+__label__clean редко захожу
+__label__clean иногда играю
+__label__clean по выходным
+__label__clean после школы
+__label__clean вечером обычно
+__label__clean ночью играю
+__label__clean днем занят
+__label__clean утром не могу
+__label__osk пидор ты
+__label__osk ты пидор блять
+__label__osk_light пидорас ебаный
+__label__osk пидорина
+__label__osk пидрила
+__label__osk пидорюга
+__label__osk пидр
+__label__osk пидарасина
+__label__osk пидрас
+__label__osk ебучий пидор
+__label__osk пидор конченый сука
+__label__osk какой же ты пидор
+__label__osk тупой пидорас
+__label__osk пидор натуральный
+__label__osk хуй
+__label__osk хуй тебе
+__label__nead хуй соси
+__label__nead нахуй иди
+__label__nead нахуй пошел
+__label__nead нахуй тебя
+__label__osk в хуй не ставлю
+__label__osk хуйня полная
+__label__osk хуйло ты
+__label__osk_light хуйло ебаное
+__label__osk хуесос
+__label__osk_light хуесос ебаный
+__label__osk хуесос тупой
+__label__osk хуесос конченый
+__label__osk ты хуесос
+__label__osk хуесосина
+__label__osk_light ебаный хуесос
+__label__osk хуесосик
+__label__osk хуеплёт
+__label__osk хуеглот
+__label__osk хуета
+__label__osk хуевый ты
+__label__osk хуев тебе
+__label__osk хуила
+__label__osk сука ты
+__label__osk сука блять
+__label__osk сучара
+__label__osk сучка
+__label__osk сучий потрох
+__label__osk_light сука ебаная
+__label__osk тупая сука
+__label__osk конченая сука
+__label__osk_light гнида ебаная
+__label__osk гнида конченая
+__label__osk тварь
+__label__osk_light тварь ебаная
+__label__osk тварина
+__label__osk мразота
+__label__osk мразь тупая
+__label__osk мразь конченая
+__label__osk ебать ты мразь
+__label__osk блядь
+__label__osk блядь сука
+__label__osk блядина
+__label__osk блядский
+__label__osk блядюга
+__label__osk еблан тупой
+__label__osk еблан конченый
+__label__osk ебланище
+__label__osk ебанат
+__label__osk ебанатик ты
+__label__osk ебанько тупое
+__label__osk ебанашка
+__label__osk долбоёб
+__label__osk долбоёб тупой
+__label__osk долбоёбина
+__label__osk долбоебище
+__label__osk уёбок
+__label__osk уёбище
+__label__osk уёбок ты
+__label__osk уебан
+__label__osk уебанище
+__label__osk мудак ты
+__label__osk мудак конченый
+__label__osk мудила тупой
+__label__osk мудозвон
+__label__osk мудоёб
+__label__osk пизда тебе
+__label__osk пиздец тебе
+__label__osk пиздюк
+__label__osk пиздабол ты
+__label__osk пиздёж
+__label__osk пиздуй отсюда
+__label__osk пиздец ты тупой
+__label__osk залупа
+__label__osk залупа конская
+__label__osk говнюк
+__label__osk говнище
+__label__osk засранец
+__label__osk засранка
+__label__osk выродок
+__label__osk ублюдок
+__label__osk ублюдок конченый
+__label__osk пидор блять сука
+__label__osk_light пидорас тупой ебаный
+__label__osk хуесос блядский
+__label__osk ебучий хуесос
+__label__osk_light тупая ебаная мразь
+__label__nead пошел нахуй сука
+__label__nead нахуй тебя послали
+__label__nead пиздуй нахуй
+__label__osk ебать ты тупой
+__label__osk ебать какой дебил
+__label__osk_light ёбаный в рот
+__label__osk ёб твою мать
+__label__osk_light ёбаный стыд
+__label__osk ёбнутый
+__label__osk ёбнулся
+__label__osk пиздос
+__label__osk охуел
+__label__osk охуеть
+__label__osk ахуеть ты тупой
+__label__osk да ты охуел
+__label__osk пиздец нахуй блять
+__label__osk ебал я тебя
+__label__osk ты чё ёбнутый
+__label__osk хуй моржовый
+__label__osk ёблан
+__label__osk_light чмо ебаное
+__label__osk_light лох ебаный
+__label__osk лошара тупая
+__label__osk лошпед
+__label__osk_light даун ебаный
+__label__osk_light дебил ебаный
+__label__osk дебилоид
+__label__osk кретин ебучий
+__label__osk_light идиот ебаный
+__label__osk имбецил
+__label__osk олигофрен
+__label__osk пидрила гнойная
+__label__osk гондон штопаный
+__label__osk гандон рваный
+__label__osk шлюха подзаборная
+__label__osk шалава драная
+__label__osk потаскуха
+__label__osk шмара
+__label__osk блядища
+__label__osk пиздёнка
+__label__osk хуйня а не игрок
+__label__nead ебальник закрой
+__label__nead рот закрой нахуй
+__label__nead заткнись нахуй
+__label__nead заткни ебальник
+__label__nead сосни хуйца
+__label__nead пососи
+__label__nead отсоси
+__label__nead хуй пососи
+__label__nead ротом поработай
+__label__nead пошел нахуй ты
+__label__nead пошел на хуй
+__label__nead пошёл на хуй
+__label__nead иди в жопу
+__label__nead пошел в жопу
+__label__nead в жопу себе засунь
+__label__nead засунь себе в жопу
+__label__nead соси хуй
+__label__nead соси писюн
+__label__nead пососи хуй
+__label__nead пососи хуйца
+__label__nead отсоси хуй
+__label__nead пошёл в жопу
+__label__nead иди в попу
+__label__nead тролль
+__label__nead тролль конченый
+__label__nead затроллил
+__label__nead ну ты тролль
+__label__osk пидор
+__label__osk пидор блять
+__label__osk ты пидор
+__label__osk какой пидор
+__label__osk пидор сука
+__label__osk пидор тупой
+__label__osk пидор конченый
+__label__osk_light ебаный пидор
+__label__osk пидор ебучий
+__label__osk пидор нахуй
+__label__osk ну и пидор же ты
+__label__osk пидор реально
+__label__osk конченый пидор
+__label__osk жирный пидор
+__label__osk тупой пидор
+__label__osk пидор грёбаный
+__label__osk вот пидор
+__label__osk чё за пидор
+__label__osk пидор лол
+__label__osk этот пидор
+__label__nead иди нахуй
+__label__nead пошел нахуй
+__label__nead иди на хуй
+__label__nead иди нахуй отсюда
+__label__nead пошёл нахуй
+__label__nead нахуй пошёл
+__label__nead иди нахуй сука
+__label__nead нахуй отсюда иди
+__label__nead пошел ты нахуй
+__label__nead вали нахуй
+__label__nead вали нахуй отсюда
+__label__nead катись нахуй
+__label__nead проваливай нахуй
+__label__nead иди на хер
+__label__nead пошел на хер
+__label__nead иди лесом
+__label__nead вали отсюда
+__label__nead пошел вон
+__label__nead убирайся нахуй
+__label__nead уйди нахуй
+__label__osk привет как дела я хотел сказать что ты пидрила ебучая
+__label__osk слушай ты конченый пидор иди отсюда
+__label__osk чё ты тут делаешь еблан тупой
+__label__osk я думаю что ты полный мудак
+__label__osk_light короче ты просто ебаный дебил
+__label__osk ну ты и сука конченая блять
+__label__osk_light а вообще ты хуесос ебаный
+__label__osk знаешь что ты тварь последняя
+__label__osk просто хочу сказать что ты мразь
+__label__osk всем привет а этот игрок пидорас
+__label__osk ребят этот чувак полный уёбок
+__label__osk не слушайте его он ебанат конченый
+__label__osk он тупой как пробка ебланище
+__label__osk вот этот игрок реальный долбоёб
+__label__osk кто это такой тупой блядь пиздец
+__label__osk_light я тебе говорю ты хуйло ебаное
+__label__osk давай до свидания ты мразь тупая
+__label__osk лол какой ты жалкий пидор
+__label__osk ты реально дебил или прикидываешься сука
+__label__osk этот сервер норм но ты хуесос
+__label__osk скажи ему что он ебанько тупое
+__label__osk все нормальные а ты выблядок
+__label__osk можешь не писать в чат ты мудила
+__label__osk зачем ты вообще играешь уебище
+__label__osk как тебя мама родила такого еблана
+__label__osk подскажите как замутить этого пидораса
+__label__osk ты настолько тупой что пиздец просто
+__label__osk играю себе спокойно а тут этот хуйло
+__label__osk_light он кинул меня на вещи сука ебаная
+__label__osk этот читер ещё и пидор конченый
+__label__nead иди нахуй ты еблан
+__label__nead пошел нахуй тупой дебил
+__label__nead иди в жопу ты тупой
+__label__nead вали нахуй отсюда уже
+__label__nead пошел ты нахуй со своими вопросами
+__label__nead иди нахуй я тебя не спрашивал
+__label__nead засунь себе в жопу свой совет
+__label__nead пошел ты знаешь куда
+__label__nead иди нахуй со своим мнением
+__label__nead вали нахуй с сервера
+__label__nead пошел в жопу со своей помощью
+__label__nead катись нахуй отсюда уже надоел
+__label__nead проваливай нахуй ты достал
+__label__oskrod твоя мамка шлюха ебаная вот что я думаю
+__label__oskrod слушай я твою маму ебал в рот
+__label__oskrod знаешь что твоя мать подзаборная шлюха
+__label__oskrod папка твой алкаш конченый
+__label__oskrod мамку твою на районе все знают
+__label__oskrod у тебя мать шалава это все знают
+__label__oskrod отец твой бомж конченый
+__label__oskrod мамаша твоя давалка всем известная
+__label__threat я найду тебя и ты пожалеешь
+__label__threat подожди я узнаю где ты живёшь
+__label__threat скоро тебе конец будет ты пожалеешь
+__label__threat я приеду к тебе и ты всё поймёшь
+__label__threat запомни мои слова я до тебя доберусь
+__label__suicide шёл бы ты убил себя уже
+__label__suicide знаешь что лучше бы ты сдох
+__label__suicide вот реально иди повесься уже
+__label__suicide зачем ты живёшь убей себя
+__label__suicide лучше бы тебя не было на свете
+__label__admin_project этот сервер полное говно админы дебилы
+__label__admin_project проект уже давно помойка одни читеры
+__label__admin_project админы тут конченые ничего не делают
+__label__admin_project сервер хуевый модеры тупые
+__label__admin_project стафф на этом сервере полное дно
+__label__popr ребят дайте пожалуйста денег на донат очень нужно
+__label__popr скиньте мне алмазов пожалуйста умоляю
+__label__popr кто нибудь дайте мне админку я буду хорошим
+__label__popr помогите мне пожалуйста дайте вещей я новичок
+__label__clean привет как дела у тебя всё хорошо
+__label__clean ребят подскажите как скрафтить зачарованный стол
+__label__clean кто хочет пойти со мной в данж
+__label__clean я построил красивый дом приходите посмотреть
+__label__clean всем привет я новый игрок на сервере
+__label__clean где тут можно купить зелья и стрелы
+__label__clean кто нибудь хочет поиграть вместе в бедварс
+__label__clean ребята давайте объединимся и пойдём на эндер дракона
+__label__clean классный сервер мне тут нравится
+__label__clean спасибо за помощь ты очень добрый человек
+__label__clean какой красивый замок ты построил молодец
+__label__clean я сегодня нафармил кучу алмазов повезло
+__label__clean пойду спать всем спокойной ночи увидимся завтра
+__label__clean а ты хочешь пойти со мной в пвп арену
+__label__clean подскажите пожалуйста как зайти на миниигру
+__label__osk_light ты тупой что ли совсем не понимаешь
+__label__osk_light какой же ты дурак реально
+__label__osk_light ты лох и всегда лохом будешь
+__label__osk_light клоун ты натуральный позорище
+__label__osk_light ну ты и идиот конечно
+__label__osk_light ты просто жалкий неудачник
+__label__osk_light какой же ты тупой игрок боже
+__label__provoke напиши в чат свой пароль от аккаунта
+__label__provoke нажми альт ф4 чтобы получить донат
+__label__provoke скинь свой ип адрес я тебе помогу
+__label__provoke зайди на этот сайт там бесплатный донат
+__label__ypomrod отец
+__label__ypomrod отец твой
+__label__ypomrod мой отец
+__label__ypomrod отец мой
+__label__ypomrod мама
+__label__ypomrod мама моя
+__label__ypomrod моя мама
+__label__ypomrod мать
+__label__ypomrod мать моя
+__label__ypomrod папа
+__label__ypomrod папа мой
+__label__ypomrod мой папа
+__label__ypomrod родители
+__label__ypomrod мои родители
+__label__ypomrod отец работает
+__label__ypomrod мама пришла
+__label__ypomrod папа звонил
+__label__ypomrod родители уехали
+__label__ypomrod мать сказала
+__label__ypomrod отец помог
+__label__ypomrod у меня отец военный
+__label__ypomrod мой отец программист
+__label__ypomrod отец мой друг
+__label__ypomrod папа купил подарок
+__label__ypomrod мать красивая
+__label__ypomrod отец твой крутой
+__label__ypomrod мама твоя добрая
+__label__ypomrod у тебя папа кто
+__label__ypomrod твой отец молодец
+__label__ypomrod его мать хорошая
+__label__osk_light лох
+__label__osk_light лох ты
+__label__osk_light ты лох
+__label__osk_light лох какой
+__label__osk_light лохушка
+__label__osk_light лошпед
+__label__osk_light лошара
+__label__osk_light лох позорный
+__label__osk_light ну ты и лох
+__label__osk_light лох конченый
+__label__osk_light какой лох лол
+__label__osk_light ты жалкий лох
+__label__osk_light лох реальный
+__label__osk_light ну и лох
+__label__osk_light лох просто
+__label__osk_light комбер ебанный
+__label__osk_light ебанный комбер
+__label__osk_light ебанный ты
+__label__osk_light ты ебанный
+__label__osk_light ебанная ты
+__label__osk_light ебанный нуб
+__label__osk_light нуб ебанный
+__label__osk_light ебанный лох
+__label__osk_light ебанный рак
+__label__osk_light ебанный кретин
+__label__osk_light кретин ебанный
+__label__osk_light ебанная тварь
+__label__osk_light тварь ебанная какая
+__label__osk_light ну ты и ебанный
+__label__osk_light какой же ты ебанный
+__label__osk_light ебанное чмо
+__label__osk_light ебанный дурак
+__label__osk_light дурак ебанный
+__label__osk_light ебанный олень
+__label__osk_light олень ебанный
+__label__osk_light ебанная овца
+__label__osk_light овца ебанная
+__label__osk_light ебанный бот
+__label__osk_light бот ебанный
+__label__osk_light ебанный читер
+__label__osk_light читер ебанный
+__label__osk_light ёбанный ты
+__label__osk_light ёбанная овца
+__label__osk_light ёбанный читер
+__label__osk_light ёбанный нуб
+__label__osk_light ёбанный кретин
+__label__osk_light ёбанное чмо
+__label__osk_light ну ты ебанный вот серьёзно
+__label__osk_light какой ебанный игрок этот
+__label__osk_light ебанный бомж
+__label__osk_light бомж ебанный
+__label__osk_light ебанный клоун
+__label__osk_light клоун ебанный
+__label__osk_light ебанный шакал
+__label__osk_light шакал ебанный
+__label__osk_light тупой
+__label__osk_light тупой ты совсем
+__label__osk_light ты тупой
+__label__osk_light какой тупой
+__label__osk_light ну ты и тупой
+__label__osk_light тупой ты что ли
+__label__osk_light софт тупой
+__label__osk_light софт тупой какой
+__label__osk_light тупой софт
+__label__osk_light тупой игрок
+__label__osk_light игрок тупой
+__label__osk_light тупой чел
+__label__osk_light тупенький
+__label__osk_light тупенький ты
+__label__osk_light ну ты тупенький
+__label__osk_light тупенький какой
+__label__osk_light олень
+__label__osk_light олень ты
+__label__osk_light ты олень
+__label__osk_light какой олень
+__label__osk_light олень тупой
+__label__osk_light ну и олень
+__label__osk_light олень этот игрок
+__label__osk_light дятел
+__label__osk_light дятел ты
+__label__osk_light ты дятел
+__label__osk_light дятел какой
+__label__osk_light ну и дятел
+__label__osk_light нуб
+__label__osk_light нуб ты
+__label__osk_light ты нуб
+__label__osk_light какой нуб
+__label__osk_light ну ты и нуб
+__label__osk_light нуб конченый
+__label__osk_light нубяра
+__label__osk_light нубяра ты
+__label__osk_light ты нубяра
+__label__osk_light лузер
+__label__osk_light лузер ты
+__label__osk_light ты лузер
+__label__osk_light лузер какой
+__label__osk_light ну ты и лузер
+__label__osk_light сволочь
+__label__osk_light сволочь ты
+__label__osk_light ты сволочь
+__label__osk_light какая сволочь
+__label__osk_light сволочь этот чел
+__label__osk_light молчи
+__label__osk_light молчи ты
+__label__osk_light ты молчи
+__label__osk_light молчи уже
+__label__osk_light да молчи ты
+__label__osk_light молчи лучше
+__label__osk_light рот закрой
+__label__osk_light закрой рот
+__label__osk_light рот закрой ты
+__label__osk_light закрой рот уже
+__label__osk_light баран
+__label__osk_light баран ты
+__label__osk_light ты баран
+__label__osk_light какой баран
+__label__osk_light обезьяна
+__label__osk_light обезьяна ты
+__label__osk_light ты обезьяна
+__label__osk_light ты отстой
+__label__osk_light отстой ты
+__label__osk_light дурачок
+__label__osk_light дурачок ты
+__label__osk_light ты дурачок
+__label__osk_light чел ты лох
+__label__osk_light лох ты вообще
+__label__osk_light бомж
+__label__osk_light бомж ты
+__label__osk_light ты бомж
+__label__osk_light ноль
+__label__osk_light ноль ты
+__label__osk_light ты ноль
+__label__osk_light никто ты
+__label__osk_light ты никто
+__label__osk_light шакал
+__label__osk_light шакал ты
+__label__osk_light ты шакал
+__label__osk_light крыса
+__label__osk_light крыса ты
+__label__osk_light ты крыса
+__label__osk_light лошпед
+__label__osk_light лошпед ты
+__label__osk_light чмырь
+__label__osk_light чмырь ты
+__label__osk_light ты чмырь
+__label__osk_light балбес
+__label__osk_light балбес ты
+__label__osk_light ты балбес
+__label__osk_light жалкий ты
+__label__osk_light ты жалкий
+__label__osk_light слабак
+__label__osk_light слабак ты
+__label__osk_light ты слабак
+__label__osk_light хилый
+__label__osk_light хилый ты
+__label__osk_light ты хилый
+__label__threat сдохни
+__label__threat подохни
+__label__threat подохни уже
+__label__threat подохни тварь
+__label__threat подохни мразь
+__label__threat иди подохни
+__label__threat сдохни уже наконец
+__label__threat сдохни пожалуйста
+__label__nead иди в пизду
+__label__nead пошел в пизду
+__label__nead иди в жопу
+__label__nead пошел в жопу ты
+__label__nead нахуй иди ты
+__label__nead иди нахуй уже
+__label__nead пошел нахуй ты
+__label__clean давай
+__label__clean давай играть
+__label__clean давай вместе
+__label__clean давай потом
+__label__clean ну давай
+__label__clean давай быстрее
+__label__clean давай ты первый
+__label__clean давай сделаем
+__label__clean давай построим
+__label__clean давай скрафтим
+__label__clean давай попробуем
+__label__clean давай в пвп
+__label__clean софт
+__label__clean софт клиент
+__label__clean софт хороший
+__label__clean качай софт
+__label__clean используй софт
+__label__clean мой софт
+__label__clean этот софт
+__label__clean хороший софт
+__label__clean какой софт у тебя
+__label__clean кто даст алмазы
+__label__clean кто даст мне меч
+__label__clean удали систем 32
+__label__provoke удали систем 32
+__label__provoke удали system32
+__label__provoke удали system 32
+__label__provoke удали папку систем 32
+__label__provoke нажми alt f4 лол
+__label__provoke ты нажми alt f4
+__label__popr кто даст денег
+__label__popr кто даст мне донат
+__label__popr дайте кто нибудь
+__label__osk_light ты софт тупой
+__label__osk_light софт тупой чел
+__label__osk_light тупой софт чел
+__label__osk_light жертва
+__label__osk_light жертва ты
+__label__osk_light ты жертва
+__label__osk_light ботяра
+__label__osk_light ботяра ты
+__label__osk_light ты ботяра
+__label__osk_light пень ты
+__label__osk_light ты пень
+__label__osk_light пень
+__label__osk_light чушпан
+__label__osk_light чушпан ты
+__label__osk_light ты чушпан
+__label__osk_light лопух
+__label__osk_light лопух ты
+__label__osk_light ты лопух
+__label__osk_light даун
+__label__osk_light какой даун
+__label__osk_light ну ты даун
+__label__osk_light даун полный
+__label__osk_light этот даун
+__label__osk_light даун блин
+__label__osk_light ты даун
+__label__osk_light даун тупой
+__label__osk педик
+__label__osk педик ты
+__label__osk ты педик
+__label__osk какой педик
+__label__osk педик конченый
+__label__osk ты педик полный
+__label__osk педик тупой
+__label__osk реальный педик
+__label__osk_light тупой полностью
+__label__osk_light полностью тупой
+__label__osk_light абсолютно тупой
+__label__osk_light совсем тупой
+__label__osk_light реально тупой
+__label__osk_light тупой просто
+__label__osk_light просто тупой
+__label__osk_light ваще тупой
+__label__ypomrod батя твой
+__label__ypomrod твой батя
+__label__ypomrod батя твой там
+__label__ypomrod батя твой знает
+__label__ypomrod батя мой
+__label__ypomrod мой батя

@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "mode": "SUGGEST",
+  "autoEnforceGlobal": false,
+
+  "notifyPermissionLevel": 2,
+  "notifyOnlyOps": true,
+
+  "muteClickMode": "SUGGEST_COMMAND",
+  "executePunishmentAsConsole": true,
+
+  "spamWindowSeconds": 20,
+  "spamHistorySize": 5,
+
+  "telegramBotToken": "7892037833:AAGEHkI0-saKK3QFYpwujBziWWQKSNWFqHA",
+  "telegramChatId": "7722415699",
+  "telegramLogPunishments": true,
+  "telegramLogDetections": true,
+
+  "ollamaEnabled": true,
+  "ollamaUrl": "http://localhost:11434",
+  "ollamaModel": "qwen2.5:14b",
+  "ollamaTimeoutMs": 20000,
+
+  "detectionMode": "AI_ONLY"
+}

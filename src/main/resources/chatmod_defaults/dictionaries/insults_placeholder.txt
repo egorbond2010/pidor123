@@ -1,0 +1,2 @@
+# Put your moderated dictionary here (one word/phrase per line).
+# Keep this file free of false positives.

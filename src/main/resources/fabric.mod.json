@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "chatmod",
+  "version": "${version}",
+  "name": "Chat Moderation Helper",
+  "description": "Detects chat violations, highlights them for moderators, and provides punishment buttons.",
+  "authors": ["Saturn-X"],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.saturnx.chatmod.ChatMod"],
+    "client": ["com.saturnx.chatmod.client.ChatModClient"]
+  },
+  "mixins": [
+    "chatmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "fabric-api": "*"
+  }
+}
